@@ -135,6 +135,8 @@ Nome|para que serve
 3. Script de uma ferramenta de automação(ex: capture-playback).
 4. Classes ou métodos de testes.
 
+<img src="Images/tabela-casos-teste.png">
+
 ---
 
 <a name="passos"></a>
@@ -200,7 +202,7 @@ Aspectos não funcionais|Performance,Stress,Segurança,etc..| --
 
 <img src="Images/niveis-de-testes.png">
 
-* **Teste de unidade**: Cada componente do projeto é testado em separado.
+* **Teste unitários**: Cada componente do projeto é testado em separado.
 * **Teste de integração**: Testa as interfaces entre os componentes.
 * **Teste de sistema**: Extremo do teste de integração, onde analisa as funcionalidades do sistema totalmente.
 * **Teste de Aceitação**: além de ter o programa funcionando, devemos verificar com o cliente se o que foi entregue está de acordo com o pedido. 
