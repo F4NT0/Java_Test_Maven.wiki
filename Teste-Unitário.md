@@ -115,9 +115,10 @@ public class RomanNumeral{
 
 Valores de Entrada|Resultado esperado
 |---|---|
-C|100
-CLV|155
-CM|900
+I|1
+VII|7
+IV|4
+XLIV|44
 
 * Com isso foi desenvolvido o seguinte **Driver de Teste**
 
